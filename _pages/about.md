@@ -11,12 +11,18 @@ profile:
   image_circular: true
   image_style: "margin-top: -60px; margin-bottom: 20px; box-shadow: 0 6px 24px rgba(27,67,50,0.12); border: 3px solid #52b788; outline: 6px solid #d0e8dc; outline-offset: -3px;"
   more_info: >
-    <div style="text-align: center; margin-top: 0.75em; position: relative; z-index: 10;">
+    <div style="display: flex; flex-direction: column; align-items: stretch; gap: 0.5em; width: fit-content; margin: 0.75em auto 0; position: relative; z-index: 10;">
       <a href="/assets/pdf/Verhaak%20CV.pdf" title="Download Curriculum Vitae"
-        style="display: inline-block; padding: 0.4em 1.2em; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 0.88em; letter-spacing: 0.12em; text-transform: uppercase; text-decoration: none; color: #2d6a4f; border: 1.5px solid #2d6a4f; border-radius: 2px; position: relative; z-index: 10;"
+        style="display: block; text-align: center; padding: 0.4em 1.2em; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 0.88em; letter-spacing: 0.12em; text-transform: uppercase; text-decoration: none; color: #2d6a4f; border: 1.5px solid #2d6a4f; border-radius: 2px; position: relative; z-index: 10;"
         onmouseover="this.style.background='#2d6a4f'; this.style.color='#fff';"
         onmouseout="this.style.background='transparent'; this.style.color='#2d6a4f';">
         Curriculum Vitae ↓
+      </a>
+      <a href="https://substack.com/@sjorsverhaak" title="Read my writing on Substack" target="_blank" rel="noopener"
+        style="display: block; text-align: center; padding: 0.4em 1.2em; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 0.88em; letter-spacing: 0.12em; text-transform: uppercase; text-decoration: none; color: #2d6a4f; border: 1.5px solid #2d6a4f; border-radius: 2px; position: relative; z-index: 10;"
+        onmouseover="this.style.background='#2d6a4f'; this.style.color='#fff';"
+        onmouseout="this.style.background='transparent'; this.style.color='#2d6a4f';">
+        Substack ↗
       </a>
     </div>
 
@@ -473,7 +479,7 @@ latest_posts:
 </div>
 
 <div class="about-fade" style="font-family: 'EB Garamond', Georgia, serif; font-size: 1em; color: #2a2218; text-align: center;">
-  For more information please visit my <a href="https://government.cornell.edu/sjors-verhaak" style="color: #2d6a4f; border-bottom: 1px solid #52b788; text-decoration: none;">Cornell University profile</a>.
+  For more information please visit my <a href="https://government.cornell.edu/sjors-verhaak" style="color: #2d6a4f; border-bottom: 1px solid #52b788; text-decoration: none;">Cornell University profile</a>, or read my writing on <a href="https://substack.com/@sjorsverhaak" style="color: #2d6a4f; border-bottom: 1px solid #52b788; text-decoration: none;">Substack</a>.
 </div>
 
 <div class="about-fade" style="margin-top: 2rem; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 0.78em; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #aac9b8; text-align: center;">
