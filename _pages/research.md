@@ -236,12 +236,10 @@ nav_order: 2
 </div>
 
 <div class="next-project-block">
-  <p class="next-project-label">Next Project</p>
-  <p class="next-project-title">Democracy at Earth's Edge</p>
+  <p class="next-project-label">Book Project</p>
+  <p class="next-project-title">Emplacing Earth</p>
   <div class="next-project-desc">
-    <p>My next project, tentatively titled <em>Democracy at Earth's Edge</em>, aims to extend this research by examining how Earth imaginaries are negotiated between global frameworks of climate governance and local democratic practices. At the global scale, I plan to analyze imaginaries embedded in institutions such as the IPCC, the UNFCCC and its COP summits, and the ICJ—institutions that rest on simultaneously contested and underexamined background understandings of Earth. At the local scale, my research will examine how communities facing floods, droughts, wildfires, and other environmental disasters draw on imaginaries to make sense of crisis and in doing so articulate new forms of democratic practice.</p>
-
-    <p>Methodologically, I plan to combine textual and discourse analysis of international institutional documents with qualitative case studies of communities navigating environmental disruption. By bringing these scales into conversation, I aim to show that the relationship between imaginaries and democratic practice is not unidirectional: global frameworks shape the resources available to communities, while local practices transform or rearticulate imaginaries in ways that unsettle official accounts.</p>
+    <p>I am currently turning my dissertation into a book, tentatively titled <em>Emplacing Earth</em>, by developing the politics of emplacement that I started to work out in the dissertation. Against the displacement of political approaches to building climate futures by systems-based ways of knowing, the book asks how those ways of knowing might be emplaced, that is, known and enacted in and through relationships to place constituted by entangled human and more-than-human political practices. In doing so, it asks how emplaced planetary politics can contribute to the cultivation of more optimistic visions of climate futures.</p>
   </div>
 </div>
 </div>
@@ -249,6 +247,12 @@ nav_order: 2
 <!-- CONFERENCE PRESENTATIONS -->
 <div class="research-section">
 <div class="research-section-title">Conference Presentations</div>
+
+<div class="presentation-item">
+  <p class="presentation-title">"Emplacing the Planetary: Rivers at the Limits of the Earth System"</p>
+  <p class="presentation-venue">Western Political Science Association Annual Meeting</p>
+  <p class="presentation-meta"><span class="presentation-type scheduled">Upcoming</span> Denver &nbsp;·&nbsp; March 2027</p>
+</div>
 
 <div class="presentation-item">
   <p class="presentation-title">"Towards a Democratic Theory of Confluential Earth Politics"</p>

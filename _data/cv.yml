@@ -4,7 +4,7 @@
     - name: Full Name
       value: Sjors Verhaak
     - name: Last Updated
-      value: February 2026
+      value: November 2026
 
 - title: Education
   type: time_table
@@ -42,7 +42,7 @@
       year: FA22
     - title: Teaching Assistant
       institution: What Makes Us Human?
-      year: SU22-25, WI25-26
+      year: SU22-26, WI25-26
     - title: Teaching Assistant
       institution: The U.S. Constitution
       year: SP22
@@ -59,7 +59,7 @@
 - title: Awards, Grants, and Fellowships
   type: time_table
   contents:
-    - year: AY24-25
+    - year: AY24-25, SP26
       items:
         - Sage Dissertation Completion Fellowship (Cornell)
     - year: AY19-20
@@ -76,13 +76,17 @@
   type: time_table
   contents:
     - title: Western Political Science Association Annual Meeting
-      year: 2026 (Scheduled)
+      year: 2027 (Upcoming)
       description:
-        - 'Paper Presenter: "Towards a Democratic Theory of Confluential Earth Politics" (April 2026)'
+        - 'Paper Presenter: "Emplacing the Planetary: Rivers at the Limits of the Earth System" (Denver, March 2027)'
+    - title: Western Political Science Association Annual Meeting
+      year: 2026
+      description:
+        - 'Paper Presenter: "Towards a Democratic Theory of Confluential Earth Politics" (San Diego, April 2026)'
     - title: Association for Political Theory Conference
       year: 2025
       description:
-        - 'Paper Presenter: "Figures of Gaia: Planetary Thinking Beyond Systems Theory" (Chicago, 2025)'
+        - 'Paper Presenter: "Figures of Gaia: Planetary Thinking Beyond Systems Theory" (Chicago, November 2025)'
     - title: Cornell Faith & Environment Collective
       year: 2025
       description:
@@ -99,9 +103,13 @@
         - 'Discussant: "With or against the State? Feminism, Prison Abolition, and the Pursuit of Justice" (Anna Terwiel, 2022)'
         - 'Discussant: "The Nomos of the Eaarth [Sic]: Schmitt, Latour, and the Politics of Planetary Habitability" (Dan Zimmer, 2020)'
 
-- title: Service
+- title: Service and Other Employment
   type: time_table
   contents:
+    - title: Rise Research Mentor
+      year: 2026-present
+      description:
+        - 'Mentor and advise secondary school students conducting and publishing academic research'
     - title: International Relations Minor and Migration Studies Minor Coordinator
       year: AY23-24
       description:

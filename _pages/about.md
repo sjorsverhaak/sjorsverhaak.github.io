@@ -441,11 +441,11 @@ latest_posts:
 </div>
 
 <div class="about-fade" style="font-family: 'EB Garamond', Georgia, serif; font-size: 1.08em; line-height: 1.85; color: #2a2218;">
-  <p class="about-bio-first reveal">I am a political theorist whose research examines the ecological crisis from the standpoint of political theory. I received my PhD from Cornell University in 2026. My dissertation, <em>Imaginaries of Earth</em>, investigates the relationship of humans to their planet through the framework of <span class="term" tabindex="0" data-def="Earth imaginaries: the implicit, shared background understandings of Earth, carried in images, metaphors, and stories.">Earth imaginaries</span>, which make sense of practices such as Earth photography, climate science and engineering, and the extension of rights to nature.</p>
+  <p class="about-bio-first reveal">My own research asks how the way people imagine the planet, and their relationship to it, shapes climate politics and potential climate futures. The understanding of the planet as an “Earth System” has become the dominant lens through which knowledge production about climate change and consideration of climate futures now proceed. Yet, as critics in the environmental humanities have pointed out, this account of the planet as a knowable and manageable “system of systems” encourages top-down technocratic approaches to the energy transition and climate engineering technologies instead of approaches emergent from community self-determination.</p>
 
-  <p class="reveal" style="margin-top: 1em;">It traces the encounter between two opposing imaginaries: a dominant planetary imaginary of human exceptionalism, mastery, and stewardship, premised on the disavowal of <span class="term" tabindex="0" data-def="Terrestriality: the constitutive earthliness of human being.">terrestriality</span>; and the Earth community imaginary sustained by the transnational Rights of Nature movement, which avows terrestriality through declaration. Their philosophical encounter is investigated through the problem space of <span class="term" tabindex="0" data-def="Gaia: a problem space in which ontological reflection about planetary being is displaced by systems understandings of the planet.">Gaia</span>.</p>
+  <p class="reveal" style="margin-top: 1em;">My work resists this displacement of political approaches to building climate futures by asking how systems-based ways of knowing might be emplaced, that is, known and enacted in and through relationships to place constituted by entangled human and more-than-human political practices. My dissertation, <em>Imaginaries of Earth</em>, conceptualizes different ways of imagining Earth by drawing on social imaginaries literature, insights from science &amp; technology studies, and political theory to present a framework of <span class="term" tabindex="0" data-def="Earth imaginaries: the implicit, shared background understandings of Earth, carried in images, metaphors, and stories.">Earth imaginaries</span>. These are shared background understandings of Earth carried in images like Earthrise, stories like those about our planetary history, and metaphors like Mother Earth or Spaceship Earth that make practices such as Earth photography, the attribution of rights to nature, and climate science and engineering legible.</p>
 
-  <p class="reveal" style="margin-top: 1em;">Rather than adjudicating between these imaginaries, I attend to their meeting at sites of confluence, where <span class="term" tabindex="0" data-def="Confluential politics: politics that emerges where the disavowal of terrestriality meets its avowal, generating more-than-human collective political subjects.">confluential politics</span> can generate more-than-human collective political subjects whose emplaced practices refigure the human-planet relation. In doing so, I aim to cultivate a distinctive multi-species and post-anthropocentric approach to contemporary democratic theorizing, while reorienting political theory to the imaginaries that both sustain—and are sustained by—politics. My next project, <em>Democracy at Earth's Edge</em>, extends this research by examining how Earth imaginaries are negotiated between global frameworks of climate governance and local democratic practices.</p>
+  <p class="reveal" style="margin-top: 1em;">I am currently turning the project into a book by developing the politics of emplacement that I started to work out in the dissertation, which asks how emplaced planetary politics can contribute to the cultivation of more optimistic visions of climate futures.</p>
 </div>
 
 <div class="about-fade">
@@ -477,7 +477,7 @@ latest_posts:
 </div>
 
 <div class="about-fade" style="margin-top: 2rem; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 0.78em; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #aac9b8; text-align: center;">
-  Last updated: September 2026
+  Last updated: November 2026
 </div>
 
 <script>
@@ -488,7 +488,7 @@ latest_posts:
   var tagline = document.getElementById('about-tagline');
   if (tagline && !reduceMotion) {
     var finalText = tagline.textContent;
-    var phrases = ['Thinking Earth.', 'Planetary imaginaries.', 'The Earth community.', 'Gaia.', 'Confluence.', finalText];
+    var phrases = ['Thinking Earth.', 'The Earth System.', 'Emplacement.', 'Climate futures.', finalText];
     var i = 0;
     tagline.textContent = phrases[0];
     var timer = setInterval(function () {
