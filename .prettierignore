@@ -10,3 +10,17 @@ _posts/2015-10-20-math.md
 _sass/font-awesome/*.scss
 _sass/tabler-icons/*.scss
 _scripts/*
+
+# Hand-customized site content and theme overrides (HTML/CSS/JS in Markdown and Liquid)
+_config.yml
+_data/cv.yml
+_data/socials.yml
+_includes/head.liquid
+_includes/header.liquid
+_pages/about.md
+_pages/blog.md
+_pages/research.md
+_pages/teaching.md
+_posts/#2015-10-20-math.md
+_sass/_cv.scss
+_sass/_variables.scss
