@@ -19,9 +19,9 @@ profile:
         Curriculum Vitae ↓
       </a>
       <a href="https://substack.com/@sjorsverhaak" title="Read my writing on Substack" target="_blank" rel="noopener"
-        style="display: block; text-align: center; padding: 0.4em 1.2em; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 0.88em; letter-spacing: 0.12em; text-transform: uppercase; text-decoration: none; color: #2d6a4f; border: 1.5px solid #2d6a4f; border-radius: 2px; position: relative; z-index: 10;"
-        onmouseover="this.style.background='#2d6a4f'; this.style.color='#fff';"
-        onmouseout="this.style.background='transparent'; this.style.color='#2d6a4f';">
+        style="display: block; text-align: center; padding: 0.1em 0; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 0.78em; letter-spacing: 0.12em; text-transform: uppercase; text-decoration: none; color: #52b788; position: relative; z-index: 10;"
+        onmouseover="this.style.color='#1b4332';"
+        onmouseout="this.style.color='#52b788';">
         Substack ↗
       </a>
     </div>
@@ -443,7 +443,7 @@ latest_posts:
 </div>
 
 <div class="about-fade">
-<p class="about-tagline" style="font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.28em; font-weight: 400; font-style: italic; color: #2d6a4f; border-left: 3px solid #52b788; padding-left: 0.85em; line-height: 1.5; margin-bottom: 1.6em;"><span class="about-tagline-text" id="about-tagline">Researcher specializing in environmental political theory and democratic thought.</span></p>
+<p class="about-tagline" style="font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.28em; font-weight: 400; font-style: italic; color: #2d6a4f; border-left: 3px solid #52b788; padding-left: 0.85em; line-height: 1.5; margin-bottom: 1.6em;"><span class="about-tagline-text" id="about-tagline">Researcher specializing in environmental political theory and climate futures.</span></p>
 </div>
 
 <div class="about-fade" style="font-family: 'EB Garamond', Georgia, serif; font-size: 1.08em; line-height: 1.85; color: #2a2218;">
