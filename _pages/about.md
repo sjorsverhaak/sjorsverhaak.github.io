@@ -209,6 +209,48 @@ latest_posts:
   }
   .defended-card:hover .defended-link { color: #1b4332; }
 
+
+  /* Earthrise hero background */
+  html { overflow-x: clip; }
+  .about-hero { position: relative; }
+  .about-hero-bg {
+    position: absolute;
+    z-index: -1;
+    top: -140px;
+    bottom: -40px;
+    left: 50%;
+    width: 100vw;
+    margin-left: -50vw;
+    background: url("{{ '/assets/img/earthrise-ghost.jpg' | relative_url }}") no-repeat left 90px top 0 / cover;
+    opacity: 0.3;
+    -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 55%, transparent 100%);
+            mask-image: linear-gradient(to bottom, #000 0%, #000 55%, transparent 100%);
+    pointer-events: none;
+    will-change: transform;
+  }
+  .earthrise-credit {
+    margin: 1.4em 0 0;
+    font-family: 'EB Garamond', Georgia, serif;
+    font-size: 0.8em;
+    line-height: 1.5;
+    color: #8a8a8a;
+    text-align: right;
+  }
+  .earthrise-credit a {
+    color: #2d6a4f;
+    border-bottom: 1px solid #b7dcc8;
+    text-decoration: none;
+  }
+  .earthrise-link {
+    color: inherit;
+    border-bottom: 1px dotted #52b788;
+    text-decoration: none;
+  }
+  .earthrise-link:hover { color: #2d6a4f; text-decoration: none; }
+  @media (max-width: 600px) {
+    .about-hero-bg { background-size: 220% auto; background-position: 6% 45%; }
+  }
+
   /* Three imaginaries globe */
   .imaginaries { margin: 2.8em 0 0.5em; text-align: center; }
   .imaginaries-label {
@@ -428,6 +470,9 @@ latest_posts:
 </style>
 
 
+<div class="about-hero">
+<div class="about-hero-bg" aria-hidden="true"></div>
+
 <div class="about-fade">
 <p class="about-hero-name"><span>Sjors</span> Verhaak</p>
 <svg class="confluence-line" viewBox="0 0 300 36" aria-hidden="true">
@@ -447,11 +492,13 @@ latest_posts:
 </div>
 
 <div class="about-fade" style="font-family: 'EB Garamond', Georgia, serif; font-size: 1.08em; line-height: 1.85; color: #2a2218;">
-  <p class="about-bio-first reveal">My own research asks how the way people imagine the planet, and their relationship to it, shapes climate politics and potential climate futures. The understanding of the planet as an “Earth System” has become the dominant lens through which knowledge production about climate change and consideration of climate futures now proceed. Yet, as critics in the environmental humanities have pointed out, this account of the planet as a knowable and manageable “system of systems” encourages top-down technocratic approaches to the energy transition and climate engineering technologies instead of approaches emergent from community self-determination.</p>
+  <p class="about-bio-first reveal">My research asks how the way people imagine the planet, and their relationship to it, shapes climate politics and potential climate futures. The understanding of the planet as an “Earth System” has become the dominant lens through which knowledge production about climate change and consideration of climate futures now proceed. Yet, as critics in the environmental humanities have pointed out, this account of the planet as a knowable and manageable “system of systems” encourages top-down technocratic approaches to the energy transition and climate engineering technologies instead of approaches emergent from community self-determination.</p>
 
-  <p class="reveal" style="margin-top: 1em;">My work resists this displacement of political approaches to building climate futures by asking how systems-based ways of knowing might be emplaced, that is, known and enacted in and through relationships to place constituted by entangled human and more-than-human political practices. My dissertation, <em>Imaginaries of Earth</em>, conceptualizes different ways of imagining Earth by drawing on social imaginaries literature, insights from science &amp; technology studies, and political theory to present a framework of <span class="term" tabindex="0" data-def="Earth imaginaries: the implicit, shared background understandings of Earth, carried in images, metaphors, and stories.">Earth imaginaries</span>. These are shared background understandings of Earth carried in images like Earthrise, stories like those about our planetary history, and metaphors like Mother Earth or Spaceship Earth that make practices such as Earth photography, the attribution of rights to nature, and climate science and engineering legible.</p>
+  <p class="reveal" style="margin-top: 1em;">My work resists this displacement of political approaches to building climate futures by asking how systems-based ways of knowing might be emplaced, that is, known and enacted in and through relationships to place constituted by entangled human and more-than-human political practices. My dissertation, <em>Imaginaries of Earth</em>, conceptualizes different ways of imagining Earth by drawing on social imaginaries literature, insights from science &amp; technology studies, and political theory to present a framework of <span class="term" tabindex="0" data-def="Earth imaginaries: the implicit, shared background understandings of Earth, carried in images, metaphors, and stories.">Earth imaginaries</span>. These are shared background understandings of Earth carried in images like <a class="earthrise-link" href="#earthrise-credit">Earthrise</a>, stories like those about our planetary history, and metaphors like Mother Earth or Spaceship Earth that make practices such as Earth photography, the attribution of rights to nature, and climate science and engineering legible.</p>
 
   <p class="reveal" style="margin-top: 1em;">I am currently turning the project into a book by developing the politics of emplacement that I started to work out in the dissertation, which asks how emplaced planetary politics can contribute to the cultivation of more optimistic visions of climate futures.</p>
+</div>
+<p class="earthrise-credit" id="earthrise-credit">Background: <em>Earthrise</em>, photographed by Bill Anders from lunar orbit, Apollo 8, 24 December 1968 (NASA, AS08-14-2383); digitally restored by Toby Ord, <a href="https://www.tobyord.com/earth" target="_blank" rel="noopener"><em>Earth Restored</em></a>.</p>
 </div>
 
 <div class="about-fade">
@@ -506,6 +553,20 @@ latest_posts:
       }, 450);
       if (i === phrases.length - 1) { clearInterval(timer); }
     }, 1700);
+  }
+
+  // Earthrise background parallax
+  var heroBg = document.querySelector('.about-hero-bg');
+  if (heroBg && !reduceMotion) {
+    var ticking = false;
+    window.addEventListener('scroll', function () {
+      if (ticking) { return; }
+      ticking = true;
+      requestAnimationFrame(function () {
+        heroBg.style.transform = 'translateY(' + (window.scrollY * 0.35) + 'px)';
+        ticking = false;
+      });
+    }, { passive: true });
   }
 
   // Scroll reveal
