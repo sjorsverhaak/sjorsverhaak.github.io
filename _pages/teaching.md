@@ -23,12 +23,6 @@ nav_order: 4
   .teaching-heading { animation-delay: 0.15s; }
   .teaching-intro  { animation-delay: 0.25s; }
 
-  .teaching-details {
-    opacity: 0;
-    animation: fadeUp 0.6s ease forwards;
-  }
-  .teaching-details:nth-of-type(1) { animation-delay: 0.35s; }
-  .teaching-details:nth-of-type(2) { animation-delay: 0.48s; }
 
   .teaching-wrapper {
     font-family: 'EB Garamond', Georgia, serif;
@@ -59,43 +53,6 @@ nav_order: 4
     margin-bottom: 2rem;
     padding-bottom: 1rem;
     border-bottom: 1px solid #d0e8dc;
-  }
-  .teaching-details {
-    margin-bottom: 0;
-    border-bottom: 1px solid #e8e4dc;
-  }
-  .teaching-details:last-child {
-    border-bottom: none;
-  }
-  .teaching-details > summary {
-    list-style: none;
-    cursor: pointer;
-    position: relative;
-    padding: 1.2rem 2rem 1.2rem 0;
-  }
-  .teaching-details > summary::-webkit-details-marker { display: none; }
-  .teaching-details > summary::after {
-    content: "▼";
-    position: absolute;
-    right: 0;
-    top: 50%;
-    transform: translateY(-50%);
-    font-size: 0.7em;
-    color: #52b788;
-    transition: transform 0.2s ease;
-  }
-  .teaching-details[open] > summary::after {
-    transform: translateY(-50%) rotate(-180deg);
-  }
-  .course-title {
-    font-family: 'Cormorant Garamond', Georgia, serif;
-    font-size: 1.4rem;
-    font-weight: 400;
-    color: #1b4332;
-    line-height: 1.3;
-  }
-  .teaching-details > summary:hover .course-title {
-    color: #2d6a4f;
   }
   .syllabus {
     font-family: 'EB Garamond', Georgia, serif;
@@ -141,16 +98,237 @@ nav_order: 4
   .syllabus li {
     margin-bottom: 0.3em;
   }
+
+  /* Course cards */
+  .course-card {
+    padding: 1.8rem 0 1.6rem;
+    border-bottom: 1px solid #e8e4dc;
+    opacity: 0;
+    animation: fadeUp 0.6s ease forwards;
+  }
+  .course-card:nth-of-type(1) { animation-delay: 0.35s; }
+  .course-card:nth-of-type(2) { animation-delay: 0.48s; }
+  .course-meta {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 0.8em;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: #52b788;
+  }
+  .course-term {
+    display: inline-block;
+    color: #fff;
+    background: #2d6a4f;
+    border-radius: 2px;
+    padding: 0.1em 0.6em;
+    margin-right: 0.6em;
+  }
+  .course-name {
+    font-family: 'Cormorant Garamond', Georgia, serif !important;
+    font-size: 2rem;
+    font-weight: 400;
+    color: #1b4332;
+    margin: 0.3em 0 0.4em;
+    line-height: 1.15;
+  }
+  .course-questions {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 1.3em;
+    font-style: italic;
+    color: #2d6a4f;
+    border-left: 3px solid #52b788;
+    padding-left: 0.85em;
+    line-height: 1.45;
+    margin: 0 0 0.8em;
+  }
+  .course-lede {
+    font-family: 'EB Garamond', Georgia, serif;
+    font-size: 1.06em;
+    line-height: 1.75;
+    color: #2a2218;
+    margin: 0;
+  }
+  .mini-label {
+    display: block;
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 0.72em;
+    font-weight: 600;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: #52b788;
+    margin: 1.3em 0 0.55em;
+  }
+  .chips { display: flex; flex-wrap: wrap; gap: 0.4em; }
+  .chip {
+    font-family: 'EB Garamond', Georgia, serif;
+    font-size: 0.92em;
+    color: #1b4332;
+    background: #f6faf7;
+    border: 1px solid #d0e8dc;
+    border-radius: 999px;
+    padding: 0.12em 0.75em;
+  }
+  .course-arc {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    gap: 1em;
+  }
+  .arc-part { border-top: 2px solid #52b788; padding-top: 0.5em; }
+  .arc-num {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 0.72em;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: #52b788;
+  }
+  .arc-title {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 1.15em;
+    font-style: italic;
+    color: #1b4332;
+    line-height: 1.25;
+    margin: 0.1em 0 0.3em;
+  }
+  .arc-topics {
+    font-family: 'EB Garamond', Georgia, serif;
+    font-size: 0.93em;
+    color: #5a5a5a;
+    line-height: 1.5;
+    margin: 0;
+  }
+
+  /* Full syllabus toggle */
+  .syllabus-toggle { margin-top: 1.4em; }
+  .syllabus-toggle > summary {
+    list-style: none;
+    display: inline-block;
+    cursor: pointer;
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 0.82em;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: #2d6a4f;
+    border: 1px solid #2d6a4f;
+    border-radius: 2px;
+    padding: 0.35em 1em;
+    transition: background 0.25s ease, color 0.25s ease;
+  }
+  .syllabus-toggle > summary::-webkit-details-marker { display: none; }
+  .syllabus-toggle > summary::after { content: ' ↓'; }
+  .syllabus-toggle[open] > summary::after { content: ' ↑'; }
+  .syllabus-toggle > summary:hover { background: #2d6a4f; color: #fff; }
+  .syllabus-toggle .syllabus { padding-top: 0.6rem; }
+
+  /* Section titles */
+  .teaching-section-title {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 0.78em;
+    font-weight: 600;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: #52b788;
+    display: flex;
+    align-items: center;
+    gap: 0.75em;
+    margin: 2.6rem 0 0.6rem;
+  }
+  .teaching-section-title::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: linear-gradient(to right, #d0e8dc, transparent);
+  }
+  .section-note {
+    font-family: 'EB Garamond', Georgia, serif;
+    color: #5a5a5a;
+    margin: 0 0 1.1em;
+  }
+
+  /* Writing sequence */
+  .sequence {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(118px, 1fr));
+    gap: 0.6em;
+  }
+  .step {
+    border: 1px solid #d0e8dc;
+    border-radius: 3px;
+    padding: 0.7em 0.75em 0.8em;
+    background: linear-gradient(to bottom, rgba(82, 183, 136, 0.06), transparent);
+  }
+  .step-num {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 0.72em;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    color: #52b788;
+  }
+  .step-title {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 1.08em;
+    color: #1b4332;
+    line-height: 1.2;
+    margin: 0.15em 0 0.35em;
+  }
+  .step-meta {
+    font-family: 'EB Garamond', Georgia, serif;
+    font-size: 0.86em;
+    color: #5a5a5a;
+    margin: 0 0 0.5em;
+  }
+  .step-bar { height: 3px; background: #d0e8dc; border-radius: 2px; }
+  .step-bar span { display: block; height: 100%; background: #52b788; border-radius: 2px; }
+
+  /* Other teaching list */
+  .teaching-list { margin: 0; padding: 0; list-style: none; }
+  .teaching-list li {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 0.2em 1em;
+    padding: 0.7em 0;
+    border-bottom: 1px solid #f0ede8;
+    font-family: 'EB Garamond', Georgia, serif;
+  }
+  .teaching-list li:last-child { border-bottom: none; }
+  .tl-course { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.15em; font-style: italic; color: #1b4332; }
+  .tl-role { display: block; font-size: 0.9em; color: #5a5a5a; font-style: normal; }
+  .tl-terms {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 0.8em;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #52b788;
+    align-self: center;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .teaching-label, .teaching-heading, .teaching-intro, .course-card { animation: none; opacity: 1; }
+  }
 </style>
 
 <div class="teaching-wrapper">
 
-  <span class="teaching-label">Teaching</span>
-  <h1 class="teaching-heading">My Courses</h1>
-  <p class="teaching-intro">First-year writing seminars in political theory, exploring the intersections of politics, nature, and democracy.</p>
+<span class="teaching-label">Teaching</span>
+<h1 class="teaching-heading">My Courses</h1>
+<p class="teaching-intro">First-year writing seminars in political theory, exploring the intersections of politics, nature, and Earth, alongside six years of teaching at Cornell as a lecturer and teaching assistant.</p>
 
-<details class="teaching-details" markdown="1">
-<summary><span class="course-title">First Year Writing Seminar: Thinking Earth</span></summary>
+<div class="course-card">
+<p class="course-meta"><span class="course-term">Fall 2025</span>Government 1101 &nbsp;·&nbsp; First-Year Writing Seminar</p>
+<h2 class="course-name">Thinking Earth</h2>
+<p class="course-lede">Earth is often seen as stabilizing politics by providing a shared and common ground. This course aims to unsettle that assumption by exploring diverse approaches to planetary thinking in politics. By engaging with these distinct “Earths,” students gain a deeper understanding of the assumptions embedded in a wide range of global political issues.</p>
+<span class="mini-label">Perspectives on Earth</span>
+<div class="chips"><span class="chip">Geographical</span><span class="chip">Theological</span><span class="chip">Eco-feminist</span><span class="chip">Scientific</span></div>
+<span class="mini-label">Applied to</span>
+<div class="chips"><span class="chip">Migration</span><span class="chip">Governance</span><span class="chip">Climate change</span><span class="chip">The ecological crisis</span><span class="chip">Artificial intelligence</span></div>
+<details class="syllabus-toggle" markdown="1">
+<summary>Full syllabus</summary>
 <div class="syllabus" markdown="1">
 
 **Course:** Government 1101  
@@ -213,9 +391,23 @@ A+ (100–97); A (96–93); A- (92–90) | B+ (89–87); B (86–83); B- (82–8
 
 </div>
 </details>
+</div>
 
-<details class="teaching-details" markdown="1">
-<summary><span class="course-title">First Year Writing Seminar: Politics and Nature</span></summary>
+<div class="course-card">
+<p class="course-meta"><span class="course-term">Spring 2023</span>Government 1101 &nbsp;·&nbsp; First-Year Writing Seminar</p>
+<h2 class="course-name">Politics and Nature</h2>
+<p class="course-questions">What is nature? Who speaks for nature? And how should humans relate to nature?</p>
+<p class="course-lede">This course explores the relationship between politics and nature in light of both anthropogenic climate change and enduring questions of power, freedom, and what it means to be human, reading ancient Greek philosophy; 17th &amp; 18th century political theory; and contemporary Indigenous, feminist, and environmental thought.</p>
+<span class="mini-label">Course arc</span>
+<div class="course-arc">
+<div class="arc-part"><span class="arc-num">Part 1</span><p class="arc-title">Central Concepts and Ideas</p><p class="arc-topics">Nature · Climate change and climate futures · The Anthropocene</p></div>
+<div class="arc-part"><span class="arc-num">Part 2</span><p class="arc-title">Nature and Rights</p><p class="arc-topics">States of nature · Rights of nature</p></div>
+<div class="arc-part"><span class="arc-num">Part 3</span><p class="arc-title">Politics and Nature Beyond Rights</p><p class="arc-topics">Settler colonialism and Indigenous knowledges · Eco-feminism · Ecologies</p></div>
+</div>
+<span class="mini-label">Thinkers we read</span>
+<div class="chips"><span class="chip">Aristotle</span><span class="chip">Thomas Hobbes</span><span class="chip">Jean-Jacques Rousseau</span><span class="chip">Bruno Latour</span><span class="chip">Donna Haraway</span><span class="chip">James Tully</span><span class="chip">Christopher Stone</span><span class="chip">Thomas Berry</span><span class="chip">Kyle Whyte</span><span class="chip">Robin Wall Kimmerer</span><span class="chip">Val Plumwood</span><span class="chip">Arne Naess</span><span class="chip">Rachel Carson</span></div>
+<details class="syllabus-toggle" markdown="1">
+<summary>Full syllabus</summary>
 <div class="syllabus" markdown="1">
 
 **Course:** Government 1101  
@@ -380,5 +572,28 @@ A+ (100–97); A (96–93); A- (92–90) | B+ (89–87); B (86–83); B- (82–8
 
 </div>
 </details>
+</div>
+
+<div class="teaching-section-title">The Writing Sequence</div>
+<p class="section-note">Both seminars build toward a final argumentative essay through a scaffolded sequence of drafts, revisions, and peer review.</p>
+<ol class="sequence">
+<li class="step"><span class="step-num">01</span><p class="step-title">Diagnostic Essay</p><p class="step-meta">500 words · ungraded</p><div class="step-bar"><span style="width: 20%;"></span></div></li>
+<li class="step"><span class="step-num">02</span><p class="step-title">Response Papers</p><p class="step-meta">2 × 250 words</p><div class="step-bar"><span style="width: 20%;"></span></div></li>
+<li class="step"><span class="step-num">03</span><p class="step-title">Interpretation &amp; Evaluation</p><p class="step-meta">1,000 words · draft + final</p><div class="step-bar"><span style="width: 40%;"></span></div></li>
+<li class="step"><span class="step-num">04</span><p class="step-title">Comparative Evaluation</p><p class="step-meta">2,000 words · draft + final</p><div class="step-bar"><span style="width: 80%;"></span></div></li>
+<li class="step"><span class="step-num">05</span><p class="step-title">Case Study</p><p class="step-meta">1,000 words · case selection + final</p><div class="step-bar"><span style="width: 40%;"></span></div></li>
+<li class="step"><span class="step-num">06</span><p class="step-title">Final Essay</p><p class="step-meta">2,500 words · draft + final</p><div class="step-bar"><span style="width: 100%;"></span></div></li>
+</ol>
+
+<div class="teaching-section-title">Other Teaching</div>
+<ul class="teaching-list">
+<li><span class="tl-course">What Makes Us Human?<span class="tl-role">Graduate Lecturer</span></span><span class="tl-terms">WI23</span></li>
+<li><span class="tl-course">What Makes Us Human?<span class="tl-role">Teaching Assistant</span></span><span class="tl-terms">SU22 – SU26, WI25 – WI26</span></li>
+<li><span class="tl-course">American Political Thought<span class="tl-role">Teaching Assistant</span></span><span class="tl-terms">FA22</span></li>
+<li><span class="tl-course">The U.S. Constitution<span class="tl-role">Teaching Assistant</span></span><span class="tl-terms">SP22</span></li>
+<li><span class="tl-course">Civil Disobedience<span class="tl-role">Teaching Assistant</span></span><span class="tl-terms">FA21</span></li>
+<li><span class="tl-course">Introduction to Political Theory<span class="tl-role">Teaching Assistant</span></span><span class="tl-terms">SP21</span></li>
+<li><span class="tl-course">Introduction to American Government and Politics<span class="tl-role">Teaching Assistant</span></span><span class="tl-terms">FA20</span></li>
+</ul>
 
 </div>

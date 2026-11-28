@@ -461,10 +461,10 @@ latest_posts:
   <span class="imaginaries-label">Imaginaries of Earth</span>
   <canvas id="imaginary-globe" class="imaginary-globe" tabindex="0" role="img" aria-label="Interactive globe. Drag to turn it; click it or press Enter to switch between two imaginaries of Earth."></canvas>
   <div class="imaginaries-modes" role="group" aria-label="Choose an imaginary of Earth">
-    <button type="button" class="imaginary-btn" data-mode="0" aria-pressed="true" data-caption="The planetary imaginary: Earth as a unified system to be modeled, measured, and managed, figuring human mastery and stewardship premised on the disavowal of terrestriality.">Earth System</button>
-    <button type="button" class="imaginary-btn" data-mode="1" aria-pressed="false" data-caption="Earth as a community of beings, human and more-than-human, whose terrestriality is avowed through declaration by the transnational Rights of Nature movement.">Earth Community</button>
+    <button type="button" class="imaginary-btn" data-mode="0" aria-pressed="true" data-caption="The planetary imaginary: Earth as a unified system to be modeled, measured, and managed, figuring human mastery premised on the disavowal of earthliness.">Earth System</button>
+    <button type="button" class="imaginary-btn" data-mode="1" aria-pressed="false" data-caption="Earth as a community of beings, human and more-than-human, where earthliness is avowed through declaration by the transnational Rights of Nature movement.">Earth Community</button>
   </div>
-  <p class="imaginaries-caption" id="imaginary-caption" aria-live="polite"><strong>Earth System.</strong> The planetary imaginary: Earth as a unified system to be modeled, measured, and managed, figuring human mastery and stewardship premised on the disavowal of terrestriality.</p>
+  <p class="imaginaries-caption" id="imaginary-caption" aria-live="polite"><strong>Earth System.</strong> The planetary imaginary: Earth as a unified system to be modeled, measured, and managed, figuring human mastery premised on the disavowal of earthliness.</p>
   <p class="imaginaries-hint">Drag to turn &nbsp;·&nbsp; click the globe to change imaginary</p>
 </div>
 
