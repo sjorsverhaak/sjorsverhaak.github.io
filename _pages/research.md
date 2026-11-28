@@ -221,7 +221,7 @@ nav_order: 2
 
 <h1 class="research-heading">Research</h1>
 
-<p class="research-intro">My work sits at the intersection of democratic theory, environmental political thought, and the philosophy of politics. I examine how Earth—as a narrative, metaphoric, and imaginative concept—figures in the politics of ecological crisis and planetary governance.</p>
+<p class="research-intro">My work sits at the intersection of political theory, environmental political thought, and the environmental humanities. I study Earth imaginaries—the shared background understandings of Earth carried in images, metaphors, and stories—and how they shape the human-planet relation and the climate futures we can envision. Against the dominance of systems-based understandings of the planet, I ask how planetary politics might be emplaced: known and enacted through relationships to place among entangled human and more-than-human beings.</p>
 
 <!-- DISSERTATION -->
 <div class="research-section">
