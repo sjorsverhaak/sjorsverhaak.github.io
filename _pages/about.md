@@ -11,19 +11,9 @@ profile:
   image_circular: true
   image_style: "margin-top: -60px; margin-bottom: 20px; box-shadow: 0 6px 24px rgba(27,67,50,0.12); border: 3px solid #52b788; outline: 6px solid #d0e8dc; outline-offset: -3px;"
   more_info: >
-    <div style="display: flex; flex-direction: column; align-items: stretch; gap: 0.5em; width: fit-content; margin: 0.75em auto 0; position: relative; z-index: 10;">
-      <a href="/assets/pdf/Verhaak%20CV.pdf" title="Download Curriculum Vitae"
-        style="display: block; text-align: center; padding: 0.4em 1.2em; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 0.88em; letter-spacing: 0.12em; text-transform: uppercase; text-decoration: none; color: #2d6a4f; border: 1.5px solid #2d6a4f; border-radius: 2px; position: relative; z-index: 10;"
-        onmouseover="this.style.background='#2d6a4f'; this.style.color='#fff';"
-        onmouseout="this.style.background='transparent'; this.style.color='#2d6a4f';">
-        Curriculum Vitae ↓
-      </a>
-      <a href="https://substack.com/@sjorsverhaak" title="Read my writing on Substack" target="_blank" rel="noopener"
-        style="display: block; text-align: center; padding: 0.1em 0; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 0.78em; letter-spacing: 0.12em; text-transform: uppercase; text-decoration: none; color: #52b788; position: relative; z-index: 10;"
-        onmouseover="this.style.color='#1b4332';"
-        onmouseout="this.style.color='#52b788';">
-        Substack ↗
-      </a>
+    <div class="profile-actions">
+      <a class="profile-cv" href="/assets/pdf/Verhaak%20CV.pdf" title="Download Curriculum Vitae">Curriculum Vitae ↓</a>
+      <a class="profile-substack" href="https://substack.com/@sjorsverhaak" title="Read my writing on Substack" target="_blank" rel="noopener">Substack ↗</a>
     </div>
 
 selected_papers: false
@@ -209,6 +199,56 @@ latest_posts:
   }
   .defended-card:hover .defended-link { color: #1b4332; }
 
+
+  /* Profile buttons (CV + Substack) */
+  .profile-actions {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.5em;
+    width: fit-content;
+    margin: 0.75em auto 0;
+    position: relative;
+    z-index: 10;
+  }
+  .profile-cv,
+  .profile-substack {
+    display: block;
+    text-align: center;
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    text-decoration: none !important;
+    border-radius: 2px;
+    transition: background 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+  }
+  .profile-cv {
+    white-space: nowrap;
+    padding: 0.4em 1.2em;
+    font-size: 0.88em;
+    color: #2d6a4f;
+    border: 1.5px solid #2d6a4f;
+  }
+  .profile-cv:hover { background: #2d6a4f; color: #fff; }
+  .profile-substack {
+    padding: 0.1em 0;
+    font-size: 0.78em;
+    color: #52b788;
+  }
+  .profile-substack:hover { color: #1b4332; }
+  @media (max-width: 767.98px) {
+    .profile-actions { align-items: center; gap: 0.6em; margin-bottom: 1.6em; }
+    .profile-cv { background: #2d6a4f; color: #fff; }
+    .profile-cv:hover { background: #1b4332; border-color: #1b4332; }
+    .profile-substack {
+      padding: 0.3em 1em;
+      font-size: 0.74em;
+      color: #2d6a4f;
+      background: #e8f5ee;
+      border: 1px solid #b7dcc8;
+    }
+    .profile-substack:hover { background: #d0e8dc; color: #1b4332; }
+  }
 
   /* Earthrise hero background */
   html { overflow-x: clip; }
